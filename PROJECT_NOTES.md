@@ -899,8 +899,6 @@ app-layer logic instead (see src/lib/workflow.ts and src/lib/actions.ts):
 - Search is `contains`-based. Fine for a firm-sized SQLite database; Postgres at
   scale would want a trigram or full-text index.
 - Bulk and search share the in-memory rate limiter's caveats (per process).
-- next@16.3.1 has a published security advisory (`npm audit`); upgrading Next is
-  a separate change from this work.
 - The scheduler has no locking beyond the in-process `inFlight` guard in
   ensurePeriodsCurrent. Two instances running the job at the same moment is
   safe (every write is a diff against existing rows) but would both log a run.
