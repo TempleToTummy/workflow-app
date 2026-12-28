@@ -210,7 +210,6 @@ pre-encryption files or reveal pre-encryption tax IDs and SSNs.
 
 These are the known gaps, in rough order of priority:
 
-- **Upgrade Next.js.** `next@16.3.1` has a published advisory (`npm audit`).
 - **Enforce 2FA.** Two-factor is available but not mandatory. Make it
   mandatory for everyone before real data goes in; the FTC Safeguards Rule
   expects MFA for anyone accessing customer information.
